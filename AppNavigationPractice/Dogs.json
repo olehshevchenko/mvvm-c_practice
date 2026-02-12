@@ -1,0 +1,52 @@
+[
+  {
+    "dogBreed": "Cocker Spaniel",
+    "description": "Friendly, affectionate dog with long ears and a gentle character",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/EnglishCockerSpaniel_black.jpg"
+  },
+  {
+    "dogBreed": "German Shepherd",
+    "description": "Loyal, courageous, and highly intelligent working dog",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/German_Shepherd_Dog.jpg"
+  },
+  {
+    "dogBreed": "Golden Retriever",
+    "description": "Kind, confident, and trustworthy companion",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Golden_Retriever_Carlos_%2810581910556%29.jpg"
+  },
+  {
+    "dogBreed": "French Bulldog",
+    "description": "Playful, smart, and adaptable city dog",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/French_Bulldog_2.jpg"
+  },
+  {
+    "dogBreed": "Bulldog",
+    "description": "Calm, courageous, and friendly dog",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Bulldog_inglese.jpg"
+  },
+  {
+    "dogBreed": "Poodle",
+    "description": "Very intelligent, active, and elegant dog",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Full_attention_%288067543690%29.jpg"
+  },
+  {
+    "dogBreed": "Beagle",
+    "description": "Curious, friendly, and great with children",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Beagle_600.jpg"
+  },
+  {
+    "dogBreed": "Rottweiler",
+    "description": "Strong, confident, and protective dog",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Rottweiler_standing_facing_left.jpg"
+  },
+  {
+    "dogBreed": "Yorkshire Terrier",
+    "description": "Small, brave, and energetic dog",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Yorkshire_Terrier_2.jpg"
+  },
+  {
+    "dogBreed": "Husky",
+    "description": "Energetic, friendly, and loves cold weather",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Black-Magic-Big-Boy.jpg"
+  }
+]
